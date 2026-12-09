@@ -7,7 +7,7 @@ name = "Concrete CMS"
 description.en = "Content Management System for Teams"
 description.fr = "Système de gestion de contenu pour les équipes"
 
-version = "9.5.7~ynh1"
+version = "9.5.8~ynh1"
 
 maintainers = []
 
@@ -64,8 +64,8 @@ ram.runtime = "250M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/concrete5/concrete5/archive/refs/tags/9.5.7.tar.gz"
-    sha256 = "c86883d6703d52892917d4d6da2e43c07e76a2fd069b4094fd3e919b586cf5e0"
+    url = "https://github.com/concrete5/concrete5/archive/refs/tags/9.5.8.tar.gz"
+    sha256 = "24b7e06ce76c83b6be59f1cc9424eb382a292f607af11d86193c95023c1b7d6b"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
